@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoachScale — Performance Analytics für Coaches</title>
+  <meta name="description" content="CoachScale bringt datengestützte Performance-Analytics für Coaches und Athleten. Tracke Fortschritte, erkenne Muster, skaliere Ergebnisse." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="logo-mark">CS</span>
+        CoachScale
+      </a>
+      <ul class="nav__links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">So funktionierts</a></li>
+        <li><a href="#pricing">Preise</a></li>
+        <li><a href="#cta" class="btn btn--sm btn--outline">Kostenlos starten</a></li>
+      </ul>
+      <button class="nav__burger" aria-label="Menü öffnen" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="container hero__inner">
+      <div class="badge">Performance Analytics</div>
+      <h1 class="hero__headline">
+        Deine Athleten.<br />
+        Deine Daten.<br />
+        <span class="gradient-text">Deine Dominanz.</span>
+      </h1>
+      <p class="hero__sub">
+        CoachScale verwandelt rohe Trainingsdaten in klare Insights — damit du
+        smarter coachst, schneller skalierst und messbare Ergebnisse lieferst.
+      </p>
+      <div class="hero__cta-group">
+        <a href="#cta" class="btn btn--primary btn--lg">Jetzt kostenlos testen</a>
+        <a href="#how" class="btn btn--ghost btn--lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Demo ansehen
+        </a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat"><span class="stat__num">12k+</span><span class="stat__label">Athleten getrackt</span></div>
+        <div class="stat__divider"></div>
+        <div class="stat"><span class="stat__num">98%</span><span class="stat__label">Coaches zufrieden</span></div>
+        <div class="stat__divider"></div>
+        <div class="stat"><span class="stat__num">3×</span><span class="stat__label">mehr Ergebnisse</span></div>
+      </div>
+    </div>
+    <div class="hero__dashboard-preview">
+      <div class="container">
+        <div class="dashboard-card">
+          <div class="dashboard-header">
+            <span class="dashboard-title">Performance Overview</span>
+            <span class="dashboard-badge">Live</span>
+          </div>
+          <div class="dashboard-grid">
+            <div class="metric-card">
+              <div class="metric-icon metric-icon--blue">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <div class="metric-info">
+                <span class="metric-value">847 W</span>
+                <span class="metric-name">Peak Power</span>
+              </div>
+              <span class="metric-delta metric-delta--up">+12%</span>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon metric-icon--green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <div class="metric-info">
+                <span class="metric-value">94%</span>
+                <span class="metric-name">Ziele erreicht</span>
+              </div>
+              <span class="metric-delta metric-delta--up">+5%</span>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon metric-icon--orange">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="metric-info">
+                <span class="metric-value">4:32 min</span>
+                <span class="metric-name">Ø Erholung</span>
+              </div>
+              <span class="metric-delta metric-delta--down">-8s</span>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon metric-icon--purple">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div class="metric-info">
+                <span class="metric-value">24</span>
+                <span class="metric-name">Aktive Athleten</span>
+              </div>
+              <span class="metric-delta metric-delta--up">+3</span>
+            </div>
+          </div>
+          <div class="chart-container">
+            <div class="chart-label">Trainingsintensität — letzte 7 Wochen</div>
+            <div class="chart-bars">
+              <div class="chart-bar" style="--h: 55%"><span class="bar-tip">KW 47</span></div>
+              <div class="chart-bar" style="--h: 70%"><span class="bar-tip">KW 48</span></div>
+              <div class="chart-bar" style="--h: 45%"><span class="bar-tip">KW 49</span></div>
+              <div class="chart-bar" style="--h: 85%"><span class="bar-tip">KW 50</span></div>
+              <div class="chart-bar" style="--h: 60%"><span class="bar-tip">KW 51</span></div>
+              <div class="chart-bar" style="--h: 90%"><span class="bar-tip">KW 52</span></div>
+              <div class="chart-bar chart-bar--active" style="--h: 75%"><span class="bar-tip">KW 1</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos">
+    <div class="container">
+      <p class="logos__label">Vertrauen von führenden Sportorganisationen</p>
+      <div class="logos__row">
+        <span class="logo-item">Sport Austria</span>
+        <span class="logo-item">Alpine Club</span>
+        <span class="logo-item">FC Vienna Pro</span>
+        <span class="logo-item">Elite Athletics</span>
+        <span class="logo-item">Peak Performance Hub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Features</div>
+        <h2>Alles was du brauchst, <br /><span class="gradient-text">um besser zu coachen</span></h2>
+        <p>Keine Tabellenkalkulationen mehr. Kein Rätselraten. Nur klare Daten und smarte Entscheidungen.</p>
+      </div>
+      <div class="features__grid">
+
+        <div class="feature-card feature-card--large">
+          <div class="feature-card__icon feature-card__icon--blue">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Echtzeit-Performance-Tracking</h3>
+          <p>Sieh die Leistungsdaten deiner Athleten in Echtzeit — während des Trainings, nicht danach. Reagiere sofort auf Anomalien und optimiere on-the-fly.</p>
+          <ul class="feature-list">
+            <li>Live-Herzfrequenz & Powermetriken</li>
+            <li>Automatische Zonenanalyse</li>
+            <li>Ermüdungserkennung durch AI</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon feature-card__icon--green">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3>Fortschrittsanalyse</h3>
+          <p>Visualisiere den Fortschritt über Wochen, Monate und Saisons. Erkenne Plateaus bevor sie entstehen.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon feature-card__icon--orange">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          </div>
+          <h3>AI-gestützte Empfehlungen</h3>
+          <p>Unser Modell analysiert Muster in deinen Athletendaten und schlägt proaktiv Trainingsanpassungen vor.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon feature-card__icon--purple">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Athleten-CRM</h3>
+          <p>Alle Athletenprofile, Kommunikation, Ziele und Notizen an einem Ort. Skaliere ohne Chaos.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon feature-card__icon--teal">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          </div>
+          <h3>Automatisierte Reports</h3>
+          <p>Wöchentliche & monatliche Reports werden automatisch erstellt und direkt an deine Athleten gesendet.</p>
+        </div>
+
+        <div class="feature-card feature-card--large feature-card--dark">
+          <div class="feature-card__icon feature-card__icon--white">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Enterprise-Sicherheit</h3>
+          <p>DSGVO-konform, Ende-zu-Ende-verschlüsselt, ISO 27001 zertifiziert. Deine Athletendaten bleiben privat — immer.</p>
+          <div class="security-badges">
+            <span class="sec-badge">DSGVO</span>
+            <span class="sec-badge">ISO 27001</span>
+            <span class="sec-badge">SOC 2</span>
+            <span class="sec-badge">Ende-zu-Ende</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">So funktionierts</div>
+        <h2>In 3 Schritten zur <span class="gradient-text">datengestützten Coaching-Praxis</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step__number">01</div>
+          <div class="step__content">
+            <h3>Verbinde deine Tools</h3>
+            <p>Integriere Garmin, Polar, Whoop, Apple Health, Google Fit und 40+ weitere Plattformen in wenigen Klicks. Keine Programmierkenntnisse nötig.</p>
+          </div>
+          <div class="step__visual">
+            <div class="integration-grid">
+              <div class="integration-chip">Garmin</div>
+              <div class="integration-chip">Polar</div>
+              <div class="integration-chip">Whoop</div>
+              <div class="integration-chip">Strava</div>
+              <div class="integration-chip">Apple Health</div>
+              <div class="integration-chip">+38 mehr</div>
+            </div>
+          </div>
+        </div>
+        <div class="step step--reverse">
+          <div class="step__number">02</div>
+          <div class="step__content">
+            <h3>Analysiere & entscheide</h3>
+            <p>CoachScale aggregiert alle Daten in einem übersichtlichen Dashboard. AI hebt wichtige Muster hervor, sodass du dich auf das Wesentliche konzentrierst.</p>
+          </div>
+          <div class="step__visual">
+            <div class="insight-card">
+              <div class="insight-icon">⚡</div>
+              <div class="insight-text">
+                <strong>Leistungsplateau erkannt</strong>
+                <span>Max Müller zeigt seit 3 Wochen stagnierende VO2max-Werte. Intensitätsanpassung empfohlen.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__number">03</div>
+          <div class="step__content">
+            <h3>Skaliere deinen Erfolg</h3>
+            <p>Betreue mehr Athleten mit weniger Aufwand. Automatisierte Workflows, Vorlagen und Batch-Kommunikation machen Skalierung möglich.</p>
+          </div>
+          <div class="step__visual">
+            <div class="scale-stat">
+              <span class="scale-num">3×</span>
+              <span class="scale-label">mehr Athleten<br />betreubar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Preise</div>
+        <h2>Transparent. Fair. <span class="gradient-text">Skalierbar.</span></h2>
+        <p>Kein Vendor-Lock-in. Jederzeit kündbar.</p>
+      </div>
+      <div class="pricing__grid">
+
+        <div class="pricing-card">
+          <div class="pricing-card__header">
+            <h3>Starter</h3>
+            <div class="price"><span class="price__amount">€29</span><span class="price__period">/Monat</span></div>
+            <p>Perfekt für Solo-Coaches die anfangen wollen.</p>
+          </div>
+          <ul class="pricing-features">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Bis zu 10 Athleten</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Basis-Analytics Dashboard</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 5 Integrationen</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Monatliche Reports</li>
+            <li class="disabled"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> AI-Empfehlungen</li>
+            <li class="disabled"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Echtzeit-Tracking</li>
+          </ul>
+          <a href="#cta" class="btn btn--outline btn--full">Kostenlos starten</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured">
+          <div class="pricing-card__badge">Beliebteste Wahl</div>
+          <div class="pricing-card__header">
+            <h3>Pro</h3>
+            <div class="price"><span class="price__amount">€79</span><span class="price__period">/Monat</span></div>
+            <p>Für wachsende Coaching-Businesses.</p>
+          </div>
+          <ul class="pricing-features">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Bis zu 50 Athleten</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Vollständiges Analytics Dashboard</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Alle 40+ Integrationen</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Wöchentliche Reports</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> AI-Empfehlungen</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Echtzeit-Tracking</li>
+          </ul>
+          <a href="#cta" class="btn btn--primary btn--full">Jetzt starten</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card__header">
+            <h3>Enterprise</h3>
+            <div class="price"><span class="price__amount">Custom</span></div>
+            <p>Für Vereine, Verbände & große Coaching-Teams.</p>
+          </div>
+          <ul class="pricing-features">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Unbegrenzte Athleten</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Custom Dashboards</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> API-Zugang</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Dedicated Account Manager</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> SLA Garantie</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> On-Premise Option</li>
+          </ul>
+          <a href="mailto:sales@coachscale.io" class="btn btn--outline btn--full">Kontakt aufnehmen</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Stimmen</div>
+        <h2>Was Coaches über CoachScale <span class="gradient-text">sagen</span></h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"CoachScale hat mein Business komplett verändert. Ich betreue jetzt doppelt so viele Athleten bei halb so viel Verwaltungsaufwand. Die AI-Insights sind Gold wert."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MK</div>
+            <div>
+              <strong>Markus Kraus</strong>
+              <span>Triathlon-Coach, Wien</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Endlich ein Tool das wirklich für Performance-Coaches gebaut wurde. Die Echtzeit-Daten während des Trainings sind ein Game-Changer für unsere Athleten."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SB</div>
+            <div>
+              <strong>Sandra Berger</strong>
+              <span>Leichtathletik-Coach, München</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Die Reports schreiben sich selbst. Meine Athleten lieben die Transparenz und ich spare locker 5 Stunden pro Woche. Bestes Investment in mein Business."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">TH</div>
+            <div>
+              <strong>Thomas Huber</strong>
+              <span>Personal Trainer & Coach, Graz</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="cta">
+    <div class="container">
+      <div class="cta__inner">
+        <div class="cta__glow"></div>
+        <h2>Bereit, dein Coaching auf das <span class="gradient-text">nächste Level</span> zu bringen?</h2>
+        <p>14 Tage kostenlos. Keine Kreditkarte. Keine Bindung.</p>
+        <form class="cta__form" id="ctaForm">
+          <input type="email" placeholder="deine@email.com" class="cta__input" required />
+          <button type="submit" class="btn btn--primary btn--lg">Kostenlos starten</button>
+        </form>
+        <p class="cta__fine">Mit dem Start stimmst du unseren <a href="#">Nutzungsbedingungen</a> und der <a href="#">Datenschutzerklärung</a> zu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">
+          <span class="logo-mark">CS</span>
+          CoachScale
+        </a>
+        <p>Performance Analytics für ambitionierte Coaches.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Twitter/X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.736l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Produkt</h4>
+          <a href="#features">Features</a>
+          <a href="#pricing">Preise</a>
+          <a href="#">Integrationen</a>
+          <a href="#">API Docs</a>
+        </div>
+        <div class="footer__col">
+          <h4>Ressourcen</h4>
+          <a href="#">Blog</a>
+          <a href="#">Case Studies</a>
+          <a href="#">Help Center</a>
+          <a href="#">Community</a>
+        </div>
+        <div class="footer__col">
+          <h4>Unternehmen</h4>
+          <a href="#">Über uns</a>
+          <a href="#">Karriere</a>
+          <a href="#">Presse</a>
+          <a href="mailto:sales@coachscale.io">Kontakt</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2026 CoachScale GmbH. Alle Rechte vorbehalten.</span>
+        <div>
+          <a href="#">Datenschutz</a>
+          <a href="#">Impressum</a>
+          <a href="#">AGB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
